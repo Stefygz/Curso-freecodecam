@@ -1,0 +1,36 @@
+img[alt] {
+  border-radius: 50%;
+  width: 300px;
+}
+
+input[type="radio"] {
+  margin: 10px;
+}
+
+input[type="checkbox"] {
+  margin: 10px;
+}
+
+a[href="https://www.freecodecamp.org/espanol/"] {
+  text-decoration: none;
+  color: orange;
+  font-weight: bold;
+}
+
+div {
+background-color: rgb(201, 163, 49);
+}
+
+h2 {
+  color: #f00;
+}
+
+img {
+  border-width: 3px;
+  border-style: outset;
+  border-color: rgb(13, 50, 24);
+}
+
+a {
+  color: green;
+}
